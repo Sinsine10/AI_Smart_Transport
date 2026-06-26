@@ -42,9 +42,9 @@ export default function HomePage() {
           Find buses, taxi stands, and plan routes across Addis Ababa with AI-powered predictions.
         </p>
         <div className="mt-4 flex flex-wrap gap-3">
-          <Link href="/nearby" className="rounded-lg bg-white px-4 py-2 text-sm font-medium text-brand-800">Nearby Stops</Link>
+          <Link href="/nearby" className="rounded-lg bg-brand-600 px-4 py-2 text-sm font-medium text-white ring-1 ring-white/30">Nearby Stops</Link>
           <Link href="/routes" className="rounded-lg bg-brand-600 px-4 py-2 text-sm font-medium text-white ring-1 ring-white/30">Plan Route</Link>
-          <Link href="/chat" className="rounded-lg bg-brand-600/50 px-4 py-2 text-sm font-medium text-white ring-1 ring-white/30">Ask AI</Link>
+          <Link href="/chat" className="rounded-lg bg-brand-600 px-4 py-2 text-sm font-medium text-white ring-1 ring-white/30">Ask AI</Link>
         </div>
       </section>
 
